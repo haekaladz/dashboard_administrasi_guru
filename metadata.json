@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Administrasi Guru",
+  "description": "Aplikasi website Dashboard Administrasi Guru yang sederhana, modern, dan responsive untuk mengelola kelas, siswa, jurnal mengajar, materi pembelajaran, dan laporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
